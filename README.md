@@ -5,31 +5,6 @@
 ## Цель курса
 Освоить базовые этапы работы с табличными данными в задачах машинного обучения: от очистки и визуализации до построения и сравнения моделей классификации.
 
-## Структура репозитория
-.
-├── README.md
-├── labs/
-│ ├── lab1.ipynb
-│ ├── lab2.ipynb
-│ ├── lab3.ipynb
-│ ├── lab4.ipynb
-│ ├── lab5.ipynb
-│ ├── lab6.ipynb
-│ ├── lab7.ipynb
-│ ├── lab8.ipynb
-│ ├── lab9.ipynb
-│ ├── lab10.ipynb
-│ ├── lab11.ipynb
-│ └── lab12.ipynb
-└── datasets/
-├── ObesityDataSet.csv
-├── ObesityDataSet_cleaned.csv
-├── obesity_train_scaled.csv
-├── obesity_test_scaled.csv
-├── obesity_train_final.csv
-└── obesity_test_final.csv
-
-
 ## Содержание лабораторных работ
 
 ### Лабораторная работа №1 — Знакомство с Google Colab
